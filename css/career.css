@@ -1,0 +1,444 @@
+
+/* =====================================================
+   CAREER PATHS PAGE
+   BALANCED EXECUTIVE DESIGN
+===================================================== */
+
+
+/* PAGE HERO */
+
+.career-page-hero {
+    background: var(--navy);
+    color: var(--white);
+    padding: 85px 0 70px;
+}
+
+.career-page-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.career-page-hero h1 em {
+    color: var(--bronze);
+    font-weight: 400;
+}
+
+.career-hero-description {
+    max-width: 650px;
+    color: #C5CFD9;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.career-hero-meta {
+    display: flex;
+    gap: 35px;
+    margin-top: 45px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.career-hero-meta span {
+    color: #D8B98E;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+/* INTRODUCTION */
+
+.career-intro {
+    background: var(--cool-white);
+}
+
+.career-intro-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.career-intro-text p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+
+/* CAREER DETAIL SECTIONS */
+
+.career-detail-section {
+    background: var(--white);
+    padding: 85px 0;
+    border-top: 1px solid var(--border);
+}
+
+.career-alternate {
+    background: #E9EDF1;
+}
+
+.career-heading-row {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 45px;
+    position: relative;
+}
+
+.career-index {
+    font-family: var(--heading-font);
+    font-size: 4.5rem;
+    line-height: 1;
+    color: var(--bronze);
+    font-weight: 500;
+}
+
+.career-heading-row h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(1.9rem, 3vw, 2.8rem);
+    color: var(--navy);
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 7px 0;
+}
+
+.career-subtitle {
+    color: var(--text-muted);
+    font-size: 0.82rem;
+}
+
+.career-status {
+    margin-left: auto;
+    background: var(--navy);
+    color: var(--white);
+    padding: 9px 14px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+
+/* CAREER OVERVIEW */
+
+.career-overview-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.career-description {
+    padding: 10px 0;
+}
+
+.career-description h3 {
+    font-family: var(--heading-font);
+    color: var(--navy);
+    font-size: 1.7rem;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.career-description p {
+    color: var(--text-muted);
+    font-size: 0.93rem;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.career-highlight {
+    background: var(--navy);
+    color: var(--white);
+    padding: 32px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.career-highlight span {
+    color: var(--bronze);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.career-highlight h3 {
+    font-family: var(--heading-font);
+    font-size: 1.8rem;
+    line-height: 1.35;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.career-highlight p {
+    color: #C5CFD9;
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+
+/* INFORMATION CARDS */
+
+.career-information-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.career-info-card {
+    background: var(--cool-white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 28px;
+}
+
+.career-alternate .career-info-card {
+    background: var(--white);
+}
+
+.info-number {
+    display: inline-block;
+    color: var(--bronze);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.career-info-card h3 {
+    font-family: var(--heading-font);
+    color: var(--navy);
+    font-size: 1.45rem;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.career-info-card ul {
+    list-style: none;
+}
+
+.career-info-card li {
+    position: relative;
+    padding-left: 20px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.career-info-card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 7px;
+    height: 7px;
+    background: var(--bronze);
+    border-radius: 50%;
+}
+
+
+/* CAREER PROGRESSION */
+
+.progression-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.progression-list div {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+
+.progression-list div:last-child {
+    border-bottom: none;
+}
+
+.progression-list span {
+    background: var(--navy);
+    color: var(--white);
+    min-width: 29px;
+    height: 29px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.progression-list p {
+    color: var(--text-main);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+
+/* COMPARISON TABLE */
+
+.career-comparison {
+    background: var(--cool-white);
+}
+
+.comparison-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 35px;
+}
+
+.comparison-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    background: var(--white);
+    border: 1px solid var(--border);
+}
+
+.comparison-table th {
+    background: var(--navy);
+    color: var(--white);
+    text-align: left;
+    padding: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.comparison-table td {
+    padding: 22px 20px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.comparison-table td:first-child {
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.comparison-table tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* NEXT SECTION */
+
+.career-next-section {
+    background: var(--graphite);
+    color: var(--white);
+    padding: 80px 0;
+}
+
+.career-next-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+}
+
+.career-next-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    line-height: 1.2;
+    font-weight: 500;
+    margin: 15px 0;
+    max-width: 650px;
+}
+
+.career-next-content h2 em {
+    color: #D8B98E;
+    font-weight: 400;
+}
+
+.career-next-content p:not(.section-label) {
+    max-width: 650px;
+    color: #C5CBD2;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .career-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .career-overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-next-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .career-status {
+        display: none;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .career-page-hero {
+        padding: 65px 0 50px;
+    }
+
+    .career-page-hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .career-hero-meta {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .career-detail-section {
+        padding: 60px 0;
+    }
+
+    .career-heading-row {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .career-index {
+        font-size: 3rem;
+    }
+
+    .career-heading-row h2 {
+        font-size: 1.7rem;
+    }
+
+    .career-information-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-info-card {
+        padding: 24px;
+    }
+
+    .career-highlight {
+        padding: 26px;
+    }
+
+    .career-next-section {
+        padding: 60px 0;
+    }
+}

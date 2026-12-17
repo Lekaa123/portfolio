@@ -1,0 +1,1091 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Supporting Evidence | Alif Haikal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+
+    <style>
+        /* =================================
+           EVIDENCE PAGE LAYOUT
+        ================================= */
+
+        .evidence-grid {
+    column-count: 2;
+    column-gap: 25px;
+    width: 100%;
+}
+
+.evidence-card {
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 25px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    height: fit-content;
+    overflow: hidden;
+}
+
+@media (max-width: 850px) {
+    .evidence-grid {
+        column-count: 1;
+    }
+}
+
+        .evidence-number {
+            display: block;
+            color: var(--bronze);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin-bottom: 12px;
+        }
+
+        .evidence-card h3 {
+            color: var(--navy);
+            font-family: var(--serif);
+            font-size: 1.5rem;
+            font-weight: 500;
+            line-height: 1.4;
+            margin-bottom: 12px;
+        }
+
+        .evidence-card > p {
+            color: var(--muted);
+            font-size: 0.85rem;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .evidence-subtitle {
+            display: block;
+            color: var(--navy);
+            font-size: 0.9rem;
+            font-weight: 700;
+            line-height: 1.5;
+            margin: 22px 0 10px;
+        }
+
+        /* IMAGE FIX */
+
+        .evidence-image {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            max-height: 320px;
+            object-fit: contain;
+            object-position: center;
+            background: #F1F3F5;
+            border: 1px solid var(--line);
+            border-radius: 4px;
+            margin: 10px auto 8px;
+        }
+
+        .transcript-image {
+            max-height: 300px;
+        }
+
+        .project-image {
+            max-height: 280px;
+        }
+
+        .certificate-image,
+        .linkedin-image {
+            max-height: 320px;
+        }
+
+        .image-caption {
+            color: var(--muted);
+            font-size: 0.75rem;
+            line-height: 1.6;
+            text-align: center;
+            margin: 8px 0 18px;
+        }
+
+        .evidence-link {
+            display: inline-block;
+            color: var(--steel);
+            font-size: 0.85rem;
+            font-weight: 700;
+            line-height: 1.7;
+            text-decoration: underline;
+            margin: 5px 12px 8px 0;
+            overflow-wrap: anywhere;
+        }
+
+        .evidence-link:hover {
+            color: var(--bronze);
+        }
+
+        .evidence-note {
+            background: #E7EBEF;
+            border-left: 3px solid var(--bronze);
+            padding: 18px 22px;
+            margin-top: 35px;
+            border-radius: 3px;
+        }
+
+        .evidence-note p {
+            color: var(--muted);
+            font-size: 0.82rem;
+            line-height: 1.8;
+        }
+
+        /* REFERENCE SECTION */
+
+        .reference-list {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 25px;
+        }
+
+        .reference-list p {
+            color: var(--muted);
+            font-size: 0.84rem;
+            line-height: 1.8;
+            padding: 13px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .reference-list p:last-child {
+            border-bottom: none;
+        }
+
+        .reference-list strong {
+            color: var(--navy);
+        }
+
+        .reference-list a {
+            color: var(--steel);
+            text-decoration: underline;
+            font-weight: 700;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 850px) {
+            .evidence-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .evidence-card {
+                padding: 24px;
+            }
+        }
+
+        @media (max-width: 620px) {
+            .evidence-card {
+                padding: 20px;
+            }
+
+            .evidence-card h3 {
+                font-size: 1.3rem;
+            }
+
+            .evidence-image {
+                max-height: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">AH<span>.</span></a>
+
+        <button class="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="career.html">Career Paths</a>
+            <a href="selected-career.html">Selected Career</a>
+            <a href="future-prospects.html">Future Prospects</a>
+            <a href="skills-gaps.html">Skills & Gaps</a>
+            <a href="development-plan.html">Development Plan</a>
+            <a href="reflection.html">Reflection</a>
+            <a class="active" href="evidence.html">Evidence</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- PAGE HERO -->
+<main>
+
+<section class="page-hero">
+    <div class="container">
+
+        <p class="section-label">SUPPORTING EVIDENCE</p>
+
+        <h1>My Academic & <em>Professional Journey.</em></h1>
+
+        <p>
+            This section presents supporting evidence of my academic
+            background, programming experience, professional training
+            and career development activities.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- EVIDENCE SECTION -->
+<section class="section">
+
+    <div class="container">
+
+        <p class="section-label">MY ACHIEVEMENTS & EXPERIENCE</p>
+
+        <h2 class="section-title">
+            Supporting <em>Evidence.</em>
+        </h2>
+
+        <p class="section-intro">
+            The following evidence highlights my educational qualifications,
+            practical programming experience and continuous efforts to
+            develop my knowledge and skills in computing.
+        </p>
+
+
+        <div class="evidence-grid">
+
+
+            <!-- EVIDENCE 01: ACADEMIC TRANSCRIPT -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 01</span>
+
+                <h3>Academic Transcript</h3>
+
+                <p>
+                    These academic records demonstrate my educational
+                    background and academic progress in Information
+                    Technology and Computer Science.
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Diploma in Information Technology
+                </h4>
+
+                <img
+                    src="assets/images/TRANSKRIP.jpg"
+                    alt="Diploma Academic Transcript"
+                    class="evidence-image transcript-image"
+                >
+
+                <p class="image-caption">
+                    Politeknik Sultan Mizan Zainal Abidin (PSMZA)
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Bachelor of Computer Science
+                </h4>
+
+                <img
+                    src="assets/images/result.png"
+                    alt="Degree Academic Record"
+                    class="evidence-image transcript-image"
+                >
+
+                <p class="image-caption">
+                    Universiti Sultan Zainal Abidin (UniSZA)
+                </p>
+
+            </article>
+
+
+            <!-- EVIDENCE 02: PROGRAMMING PROJECTS -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 02</span>
+
+                <h3>Programming Projects</h3>
+
+                <p>
+                    These projects demonstrate my practical programming
+                    experience, problem-solving abilities and application
+                    development skills gained throughout my studies.
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Project 01 – FindMate
+                </h4>
+
+                <img
+                    src="assets/images/findmate.png"
+                    alt="FindMate Project Screenshot"
+                    class="evidence-image project-image"
+                >
+
+                <p class="image-caption">
+                    Final Year Project – Image-Based Lost and Found System
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Project 02 – Other Programming Project
+                </h4>
+
+                <img
+                    src="assets/images/other.jpeg"
+                    alt="Programming Project Screenshot"
+                    class="evidence-image project-image"
+                >
+
+                <p class="image-caption">
+                    Programming and Application Development Project
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Project 03 – Hostel Maintenance System
+                </h4>
+
+                <img
+                    src="assets/images/hm1.jpg"
+                    alt="Hostel Maintenance System Screenshot 1"
+                    class="evidence-image project-image"
+                >
+
+                <img
+                    src="assets/images/hm2.jpg"
+                    alt="Hostel Maintenance System Screenshot 2"
+                    class="evidence-image project-image"
+                >
+
+                <img
+                    src="assets/images/hm3.png"
+                    alt="Firebase Database Screenshot"
+                    class="evidence-image project-image"
+                >
+
+                <p class="image-caption">
+                    Mobile Application and Firebase Database
+                </p>
+
+            </article>
+
+
+            <!-- EVIDENCE 03: COURSERA CERTIFICATE -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 03</span>
+
+                <h3>Professional Training & Certificate</h3>
+
+                <p>
+                    This certificate represents my commitment to
+                    continuous learning and improving my technical
+                    knowledge through online professional training.
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Coursera Certificate
+                </h4>
+
+                <img
+                    src="assets/images/cert.png"
+                    alt="Coursera Course Completion Certificate"
+                    class="evidence-image certificate-image"
+                >
+
+                <p class="image-caption">
+                    Online Professional Learning – Coursera
+                </p>
+
+                <p>
+                    Completing online courses allows me to gain
+                    additional knowledge and develop skills beyond
+                    my university coursework.
+                </p>
+
+            </article>
+
+
+            <!-- EVIDENCE 04: LINKEDIN -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 04</span>
+
+                <h3>Professional Profile – LinkedIn</h3>
+
+                <p>
+                    My LinkedIn profile provides an overview of my
+                    professional background, educational qualifications,
+                    technical skills and career interests.
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    LinkedIn Profile
+                </h4>
+
+                <img
+                    src="assets/images/linked.png"
+                    alt="My LinkedIn Profile Screenshot"
+                    class="evidence-image linkedin-image"
+                >
+
+                <p class="image-caption">
+                    Professional Networking Profile
+                </p>
+
+                <a
+                    href="https://www.linkedin.com/in/alif-haikal-196b192b1/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Visit My LinkedIn Profile
+                </a>
+
+                <p>
+                    LinkedIn helps me present my professional identity,
+                    connect with people in the technology industry
+                    and explore future career opportunities.
+                </p>
+
+            </article>
+
+
+            <!-- EVIDENCE 05: JOB ADVERTISEMENTS -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 05</span>
+
+                <h3>Actual Job Advertisements</h3>
+
+                <p>
+                    These job advertisements provide examples of entry-level
+                    software development opportunities in Malaysia. They
+                    also help me understand the qualifications and
+                    expectations required by employers.
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Job Advertisement 01 – AEON Co. (M) Bhd.
+                </h4>
+
+                <img
+                    src="assets/images/job1.png"
+                    alt="Junior Software Developer vacancy at AEON"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    Junior Software Developer – Maluri, Kuala Lumpur
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Job Advertisement 02 – Direct Access Solutions Sdn. Bhd.
+                </h4>
+
+                <img
+                    src="assets/images/job2.png"
+                    alt="Junior Software Developer vacancy at Direct Access Solutions"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    Junior Software Developer – Kuala Lumpur
+                </p>
+
+                <p>
+                    Both advertisements show that software development
+                    roles involve programming, application development
+                    and technical problem-solving skills.
+                </p>
+
+            </article>
+
+
+            <!-- EVIDENCE 06: CAREER WEBSITE RESEARCH -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 06</span>
+
+                <h3>Career Website Research</h3>
+
+                <p>
+                    I explored different career platforms to identify job
+                    opportunities related to software development and
+                    cybersecurity. These platforms help me understand
+                    current employment opportunities and industry requirements.
+                </p>
+
+                <h4 class="evidence-subtitle">JobStreet Malaysia</h4>
+
+                <img
+                    src="assets/images/jeb1.png"
+                    alt="JobStreet Malaysia job search results"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    Software Developer job search on JobStreet Malaysia.
+                </p>
+
+                <a
+                    href="https://my.jobstreet.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Visit JobStreet
+                </a>
+
+                <h4 class="evidence-subtitle">LinkedIn Jobs</h4>
+
+                <img
+                    src="assets/images/jeb2.png"
+                    alt="LinkedIn Jobs search results"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    Software Developer job search on LinkedIn.
+                </p>
+
+                <a
+                    href="https://www.linkedin.com/jobs/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Visit LinkedIn Jobs
+                </a>
+
+                <h4 class="evidence-subtitle">Indeed Malaysia</h4>
+
+                <img
+                    src="assets/images/jeb3.png"
+                    alt="Indeed Malaysia job search results"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    Software Developer job search on Indeed Malaysia.
+                </p>
+
+                <a
+                    href="https://malaysia.indeed.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Visit Indeed Malaysia
+                </a>
+
+            </article>
+
+
+            <!-- EVIDENCE 07: PROFESSIONAL BODIES -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 07</span>
+
+                <h3>Professional Bodies</h3>
+
+                <p>
+                    Professional organisations provide industry knowledge,
+                    professional development opportunities and resources
+                    for individuals working in computing and cybersecurity.
+                    These organisations are relevant to my selected career
+                    as a Secure Software Developer.
+                </p>
+
+                <h4 class="evidence-subtitle">ISACA</h4>
+
+                <img
+                    src="assets/images/body1.png"
+                    alt="ISACA Official Website"
+                    class="evidence-image"
+                >
+
+                <p>
+                    ISACA supports professionals in information systems,
+                    IT governance, risk management and cybersecurity.
+                </p>
+
+                <a
+                    href="https://www.isaca.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Visit ISACA Official Website
+                </a>
+
+                <h4 class="evidence-subtitle">ISC2</h4>
+
+                <img
+                    src="assets/images/body2.png"
+                    alt="ISC2 Official Website"
+                    class="evidence-image"
+                >
+
+                <p>
+                    ISC2 is a professional organisation that provides
+                    cybersecurity certifications, education and resources
+                    for cybersecurity practitioners.
+                </p>
+
+                <a
+                    href="https://www.isc2.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Visit ISC2 Official Website
+                </a>
+
+                <h4 class="evidence-subtitle">
+                    Association for Computing Machinery (ACM)
+                </h4>
+
+                <img
+                    src="assets/images/body3.png"
+                    alt="ACM Official Website"
+                    class="evidence-image"
+                >
+
+                <p>
+                    ACM is an international organisation that supports
+                    computing professionals, educators and researchers
+                    through publications, learning resources and
+                    professional communities.
+                </p>
+
+                <a
+                    href="https://www.acm.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Visit ACM Official Website
+                </a>
+
+            </article>
+
+
+            <!-- EVIDENCE 08: CERTIFICATION REQUIREMENTS -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 08</span>
+
+                <h3>Professional Certification Requirements</h3>
+
+                <p>
+                    Professional certifications help individuals demonstrate
+                    their knowledge and skills in specialised areas.
+                    The following certifications are relevant to cybersecurity
+                    and secure software development. They are presented as
+                    career research, not as certifications I have obtained.
+                </p>
+
+                <h4 class="evidence-subtitle">CompTIA Security+</h4>
+
+                <img
+                    src="assets/images/cert1.png"
+                    alt="CompTIA Security Plus Certification Information"
+                    class="evidence-image"
+                >
+
+                <p>
+                    CompTIA Security+ covers essential cybersecurity concepts,
+                    including threats, vulnerabilities, security architecture
+                    and risk management.
+                </p>
+
+                <a
+                    href="https://www.comptia.org/certifications/security"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    View CompTIA Security+ Requirements
+                </a>
+
+                <h4 class="evidence-subtitle">
+                    ISC2 Certified in Cybersecurity (CC)
+                </h4>
+
+                <img
+                    src="assets/images/cert2.png"
+                    alt="ISC2 Certified in Cybersecurity Information"
+                    class="evidence-image"
+                >
+
+                <p>
+                    ISC2 CC is an entry-level certification that introduces
+                    fundamental cybersecurity knowledge, including security
+                    principles, access controls and network security.
+                </p>
+
+                <a
+                    href="https://www.isc2.org/certifications/cc"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    View ISC2 CC Requirements
+                </a>
+
+                <h4 class="evidence-subtitle">ISC2 CSSLP</h4>
+
+                <img
+                    src="assets/images/cert3.png"
+                    alt="ISC2 CSSLP Certification Information"
+                    class="evidence-image"
+                >
+
+                <p>
+                    CSSLP focuses on secure software development throughout
+                    the software development lifecycle, including secure
+                    design, implementation, testing and deployment.
+                </p>
+
+                <a
+                    href="https://www.isc2.org/certifications/csslp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    View ISC2 CSSLP Requirements
+                </a>
+
+            </article>
+
+
+            <!-- EVIDENCE 09: INDUSTRY REPORTS -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 09</span>
+
+                <h3>Industry Reports</h3>
+
+                <p>
+                    Industry reports help me understand current cybersecurity
+                    trends, workforce requirements and challenges affecting
+                    organisations. These reports also provide useful insights
+                    into the skills needed for my future career.
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    01 – ISC2 Cybersecurity Workforce Study 2026
+                </h4>
+
+                <img
+                    src="assets/images/ar1.png"
+                    alt="ISC2 Cybersecurity Workforce Study 2026 report cover"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    ISC2 Cybersecurity Workforce Study 2026 – Report Cover
+                </p>
+
+                <img
+                    src="assets/images/ar2.png"
+                    alt="ISC2 2026 cybersecurity workforce findings"
+                    class="evidence-image"
+                >
+
+                <p>
+                    This report highlights the growing importance of AI,
+                    cloud security and specialised technical skills in
+                    the cybersecurity workforce.
+                </p>
+
+                <a
+                    href="https://www.isc2.org/insights/2026/12/2026-isc2-cybersecurity-workforce-study"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Read ISC2 Workforce Study 2026
+                </a>
+
+                <h4 class="evidence-subtitle">
+                    02 – Cyber Resilience in Malaysia 2026
+                </h4>
+
+                <img
+                    src="assets/images/ar3.png"
+                    alt="PIKOM Cyber Resilience in Malaysia 2026 report cover"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    PIKOM – Beyond Compliance: The State of Cyber Resilience
+                    in Malaysia 2026
+                </p>
+
+                <img
+                    src="assets/images/ar4.png"
+                    alt="PIKOM Malaysia cyber resilience report findings"
+                    class="evidence-image"
+                >
+
+                <p>
+                    This report provides a local perspective on cybersecurity
+                    challenges, organisational readiness and the importance
+                    of strengthening cyber resilience in Malaysia.
+                </p>
+
+                <a
+                    href="https://pikom.org.my/2026/Cyber_Resilience_in_Malaysia_2026.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Read PIKOM Cyber Resilience Report
+                </a>
+
+            </article>
+
+
+            <!-- EVIDENCE 10: TRAINING OPPORTUNITIES -->
+            <article class="evidence-card">
+
+                <span class="evidence-number">EVIDENCE 10</span>
+
+                <h3>Training Opportunities</h3>
+
+                <p>
+                    These learning platforms offer opportunities to strengthen
+                    my knowledge of secure coding, application security
+                    and cybersecurity.
+                </p>
+
+                <h4 class="evidence-subtitle">
+                    Developing Secure Software – OpenSSF
+                </h4>
+
+                <img
+                    src="assets/images/t1.png"
+                    alt="OpenSSF Developing Secure Software Training"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    OpenSSF – Developing Secure Software course.
+                </p>
+
+                <a
+                    href="https://openssf.org/training/courses/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Explore OpenSSF Training
+                </a>
+
+                <h4 class="evidence-subtitle">
+                    Cisco Networking Academy
+                </h4>
+
+                <img
+                    src="assets/images/t2.png"
+                    alt="Cisco Networking Academy Cybersecurity Training"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    Cisco Networking Academy – Cybersecurity learning opportunities.
+                </p>
+
+                <a
+                    href="https://www.netacad.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Explore Cisco Networking Academy
+                </a>
+
+                <h4 class="evidence-subtitle">
+                    PortSwigger Web Security Academy
+                </h4>
+
+                <img
+                    src="assets/images/t3.png"
+                    alt="PortSwigger Web Security Academy"
+                    class="evidence-image"
+                >
+
+                <p class="image-caption">
+                    PortSwigger – Web Security Academy and practical security labs.
+                </p>
+
+                <a
+                    href="https://portswigger.net/web-security"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="evidence-link"
+                >
+                    Explore Web Security Academy
+                </a>
+
+            </article>
+
+
+           <!-- EVIDENCE 11: CV / RESUME -->
+<article class="evidence-card">
+
+    <span class="evidence-number">EVIDENCE 11</span>
+
+    <h3>Curriculum Vitae (CV)</h3>
+
+    <p>
+        My two-page resume summarises my academic qualifications,
+        technical skills, project experience and professional background.
+    </p>
+
+    <div class="resume-images">
+        <img src="assets/images/resume1.jpg" alt="Resume Page 1">
+        <img src="assets/images/resume2.jpg" alt="Resume Page 2">
+    </div>
+
+</article>
+
+
+        </div>
+
+
+        <!-- REFERENCES -->
+        <div class="content-block" style="margin-top: 60px;">
+
+            <p class="section-label">ADDITIONAL LEARNING RESOURCES</p>
+
+            <h2 class="section-title">
+                Security <em>References.</em>
+            </h2>
+
+            <div class="reference-list">
+
+                <p>
+                    <strong>OWASP Foundation.</strong>
+                    OWASP Top 10 – Web Application Security Risks.
+                    <br>
+                    <a
+                        href="https://owasp.org/www-project-top-ten/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Visit OWASP
+                    </a>
+                </p>
+
+                <p>
+                    <strong>National Institute of Standards and Technology (NIST).</strong>
+                    Secure Software Development Framework (SSDF).
+                    <br>
+                    <a
+                        href="https://csrc.nist.gov/projects/ssdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Visit NIST
+                    </a>
+                </p>
+
+                <p>
+                    <strong>CompTIA.</strong>
+                    Security+ Certification.
+                    <br>
+                    <a
+                        href="https://www.comptia.org/certifications/security"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Visit CompTIA
+                    </a>
+                </p>
+
+                <p>
+                    <strong>ISC2.</strong>
+                    Certified in Cybersecurity (CC).
+                    <br>
+                    <a
+                        href="https://www.isc2.org/certifications/cc"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Visit ISC2
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- NEXT PAGE -->
+        <div class="next-panel">
+
+            <div>
+                <p class="section-label">END OF PORTFOLIO</p>
+
+                <h3>Thank You for Visiting My E-Portfolio.</h3>
+
+                <p>
+                    Explore my academic journey, career interests
+                    and development towards secure software development.
+                </p>
+            </div>
+
+            <a href="index.html" class="btn">
+                Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <a href="index.html" class="logo footer-logo">
+                AH<span>.</span>
+            </a>
+
+            <p>Computer Science | Software Development</p>
+        </div>
+
+        <p>© 2026 Alif Haikal. Personal E-Portfolio.</p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
